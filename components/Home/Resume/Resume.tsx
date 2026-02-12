@@ -21,8 +21,8 @@ const Resume = () => {
           >
             <ResumeCard
               Icon={SiReact}
-              role="Frontend Developer — Frovo"
-              date="Oct 2025 – Present"
+              role="Software Developer - Frovo"
+              date="Oct 2025 - Present"
               description="Developing modern, responsive, and scalable web interfaces using React, Next.js, and Tailwind CSS. Contributed to key Frovo modules including the official Frovo Portfolio Website, Super Admin Panel, Warehouse Management System, and Vendor Management System. Responsible for UI components, API integration, and improving overall user experience."
             />
             <ResumeCard
